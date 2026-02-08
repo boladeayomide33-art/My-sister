@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To My Amazing sister💜</title>
+<style>
+body{
+margin:0;
+font-family:Segoe UI;
+background:#5b2c6f;
+color:white;
+overflow:hidden;
+text-align:center;
+}
+.page{
+display:none;
+height:100vh;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+padding:25px;
+}
+.active{display:flex;}
+button{
+padding:14px 28px;
+font-size:18px;
+border:none;
+border-radius:10px;
+background:white;
+color:#5b2c6f;
+margin:10px;
+cursor:pointer;
+}
+.heart{
+position:fixed;
+font-size:22px;
+animation:float 8s linear infinite;
+}
+@keyframes float{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-10vh);}
+}
+p{max-width:600px; line-height:1.7;}
+</style>
+</head>
+<body>
+
+<script>
+setInterval(()=>{
+let h=document.createElement("div");
+h.className="heart";
+h.innerText="💜";
+h.style.left=Math.random()*100+"vw";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),8000);
+},300);
+</script>
+
+<!-- Page 1 -->
+<div class="page active" id="p1">
+<h1>A Special Message For You 💜</h1>
+<button onclick="next(2)">Open</button>
+</div>
+
+<!-- Page 2 -->
+<div class="page" id="p2">
+<h2>You are more than a cousin to me</h2>
+<button onclick="next(3)">Continue</button>
+</div>
+
+<!-- Page 3 -->
+<div class="page" id="p3">
+<p>
+I just want you to know how deeply I appreciate you. Your care, your advice, your presence, and the way you always show up for me mean more than words can express. You have been a source of comfort, wisdom, and strength in my life.
+</p>
+<button onclick="next(4)">Next</button>
+</div>
+
+<!-- Page 4 -->
+<div class="page" id="p4">
+<p>
+Thank you for always guiding me when I am confused, encouraging me when I feel low, and reminding me to stay focused when life feels overwhelming. Your words have shaped my thinking in so many positive ways.
+</p>
+<button onclick="next(5)">Next</button>
+</div>
+
+<!-- Page 5 -->
+<div class="page" id="p5">
+<p>
+You have a beautiful heart. The way you care for people, the way you advise with patience, and the way you support without judging is rare. I am truly blessed to have you in my life.
+</p>
+<button onclick="next(6)">Next</button>
+</div>
+
+<!-- Page 6 -->
+<div class="page" id="p6">
+<p>
+No matter where life takes us, I will always be grateful for you. Thank you for being my support system, my adviser, and someone I can always rely on.
+</p>
+<br><br>
+<b>With gratitude,<br>OMOTUNDE MOBOLADE ENOCH</b>
+</div>
+
+<script>
+function next(n){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById('p'+n).classList.add('active');
+}
+</script>
+
+</body>
+  </html>
